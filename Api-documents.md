@@ -26,7 +26,7 @@
 }
 ```
 ---
-### API : [GET] Search User by name
+### API : [GET] Search Product by name
 |    Method     |      Url      |    Description     | 
 | ------------- | ------------- | -------------      |
 | GET  | /product?name=  | get product by name | 
